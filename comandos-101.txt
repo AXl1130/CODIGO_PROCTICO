@@ -1,0 +1,196 @@
+1. cd (espacio : nos permite navegar a otras carpetas ejemplo documentos , galería , musica entre otros) desktop
+2. cd.. o cd (espacio)..  (este comando nos permite salir de la carpeta de donde estamos  )
+3. dir (este comando nos permite mostrar o verr una lsita de archivos subdirectorios de la carpeta )
+4. cls (este comando permite borrar o limpiar toda la consalo)
+5. para crear una carpeta ejecuto los siguiente comandos : dir (para mostrar las carpetas) luego el comando " cd (espacio)" y el nombre de la carpeta o directorio a la cual quieres acceder estos pueden ser por ejemplo :escritorio, documentos, musica, galeria entre otros.
+
+      luego ejecutamos 2 comandos que son :
+6.  mkdir (espacio) y el nombre de la carpeta la cual vas a crear.
+7.  o md (espacio) y el nombre de la carpeta la cual vas a crear.
+
+en el caso de que quieras no solo crear una sola carpeta ejecuta los comandos de la siguiente manera.
+8.  md (espacio) "nombre la carpeta" (espacio) "nombre la carpeta" (espacio) "nombre la carpeta" (espacio) "nombre la carpeta"
+ejemplo:
+
+md (espacio)imagenes (espacio)videos (espacio) datos (espacio)informe
+
+y para para crear una carpeta donde su nombre tenga espacio ejecuta el comando de la siguiente manera :  
+
+md (espacio) y entre comilla doble pongo el nombre asi "mis talleres" o 
+mkdir (espacio) y entre comilla doble pongo el nombre asi "mis talleres"
+
+en el caso de que por accidente se me olvido o no puse las comilla aumaticamente se crearia dos o multiples carpetas segun el nombre que tenga.
+
+  ahora con el mismo comando puedo crear una carpetas con una subcarpetas o multiples subcarpetas
+9. mkdir (espacio)"nombre de la carpeta"\(barra invertida)"nombre de la subcarpeta"\(barra invertida)"nombre de la otra subcarpeta"
+por ejemplo:
+mkdir (espacio)cmd\comandos\beta 
+
+10. o   md (espacio)"nombre de la carpeta"\(barra invertida)"nombre de la subcarpeta"\(barra invertida)"nombre de la otra subcarpeta"
+por ejemplo:
+md (espacio)cmd\comandos\beta 
+
+en el caso donde yo quiera crear varias carpetas y varias subcarpetas ejecuto el siguiente comando
+
+11. md (espacio)"nombre de la carpeta"\(barra invertida)"nombre de la subcarpeta"  (espacio)"nombre de la otra carpeta"\(barra invertida)"nombre de la subcarpeta"
+por ejemplo
+md (espacio)carpeta1\subcarpeta1\comandos\beta 
+ (espacio)carpeta2\subcarpeta1\comandos\beta  (espacio)carpeta3\subcarpeta1\comandos\beta 
+
+12.ren (espacio)digital (espacio)archivo : este comando nos sirve para renombrar alguna carpeta y se hace de la siguiente manera
+
+   ren (espacio)"nombre de la carpeta" (espacio)"nombre de la nueva carpeta"
+
+
+13.ren (espacio)digital tarea (espacio)nuevo_archivo:  este comando nos sirve para renombrar alguna carpeta y se hace de la siguiente manera
+
+   ren (espacio)"nombre carpeta" (espacio)nombreNueva_carpeta
+
+14.rd (espacio)mis_archivos : este comando sirve para eliminar carpetas y funciona asi
+
+rd "nombre de la carpeta y enter"
+
+15.rd (espacio)"mis archivos" : este comando sirve para eliminar carpetas donde su nombre tenga espacio
+
+      comandos para crear archivos 
+
+16.copy nul(para un archivo vacio) index.thml
+17.cop con(para crear un archivo donde este tendra un contenido) index2.thml    ( para cerrar o salir control + Z  ) 
+18.copy nul(para un archivo vacio) mi_texto.txt
+19.cop con(para crear un archivo donde este tendra un contenido) mi_texto2.txt   ( para cerrar o salir control + Z  ) 
+20.copy nul(para un archivo vacio) index.py
+21.copy nul(para un archivo vacio) excel.xlsx
+22.copy nul(para un archivo vacio) word.doc
+
+           comandos para eliminar archivos 
+
+23.del word.doc
+
+        comandos para eliminar archivos dentro de una carpeta
+
+24.del archivos (le desimos que si estamos seguro)
+    
+      comandos para copiar un  archivo dentro de una carpeta
+
+25.copy word.doc archivos(nombre de la carpeta destino)
+
+
+
+26.cd archivos (comando para entrar a la carpeta)
+
+          comandos para eliminar una carpeta con un archivos dentro
+
+27.rmdir /s(su indicador) archivos(nombre de la carpeta) 
+     le decimos que si estamos seguro "S"
+
+
+      comandos para COPIAR un archivos dentro de una carpeta que esta en documentos para el escritorio que es la ruta destino}
+
+28.xcopy /s C:\Users\"Windows 11"\Pictures\"Saved Pictures" (ahora pongo la ruta donde quiero que se ubique)C:\Users\"Windows 11"\Desktop
+ 
+siempre debe de tener en cuenta los nombres con espacio debe de estar entre comillas
+
+
+
+       comandos para eliminar varias carpeta 
+
+27.rmdir archivos musica video 
+     le decimos que si estamos seguro "S"
+
+
+    comandos para abrir o ejecutar aplicacion desde simbolo de sistema
+
+28.cd\  : para ir a la raiz o a la unidad 
+          ejecutamos dir para ver el contenido 
+          ejecutamos cd windows(o otra carpeta)\system32
+
+29.dir *.exe  : este comando sirve para ver las apps ejecutables que son de [ .exe ]
+30.control(nombre del ejecutable).exe
+    para salir recuerda que es [ cd.. ]
+
+
+
+si quieres abrir por ejemplo un block de notas o otra aplicacion
+
+31. C:\Windows>dir *.exe  :  para ver la lista con .exe
+32. C:\Windows>notepad.exe para asi  abrir el bloc de nota
+
+
+     comando de ayuda 
+
+33. cd /?  :comando para ver toda la informacion del comando y los detalles del comando o sus espeficacion 
+
+
+  para abir un archivo office
+
+34.cd "program files"
+   cd root
+   dir para ver la lista
+   cd office16  para entrar a la carpeta de office
+   dir *.exe para ver los ejecutables
+   EXCEL.EXE para abrir excel o word , power point
+   
+  recuerda para limpiar es cls
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,90 @@
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+}
+
+.div{
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+}
+
+.div-1{
+    background-color: rgb(255, 255, 255);
+    width: 90px;
+    height: 80px;
+}
+.div-1 .lup {
+    list-style: none;
+}
+.div-2{
+    background-color: rgb(255, 255, 255);
+    width: 300px;
+    height: 200px;
+}
+.div-2 .nombre{
+    list-style: none;
+}
+.div-2 .nombre a{
+text-decoration: none;
+}
+
+.div-3{
+    background-color: rgb(255, 255, 255);
+    width: 90px;
+    height: 80px;
+}
+.div-3 .sing{
+    list-style: none;
+}
+.sesion{
+    width: 24px;
+    height: 24px;
+}
+
+h1{
+    color: black;
+    font-size: 55px;
+    font-weight: bold;
+}
+
+
+
+
+.logo{
+    width: 150px;
+    height: 140px;
+}
+.lupa{
+    width: 50px;
+    height: 40px;
+}
+.sesion{
+    width: 50px;
+    height: 40px;
+}
+
+
+.navegacion{
+background-color: rgb(255, 255, 255);
+margin: 0px 300px;
+padding: 0px 300px;
+}
+.navegacion .nav-links{
+    list-style: none;
+}
+.navegacion .nav-links li{
+    display: inline-block;
+    padding: 0px 20px;
+
+}
+.navegacion .nav-links a{
+    font-size: 10;
+    color: black;
+    text-decoration: none;
+   
+
+}
+
+ul{
+    font-size: 22px;
+}
