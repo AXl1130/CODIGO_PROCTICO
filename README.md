@@ -84,7 +84,6 @@ Los archivos están organizados por bloques/clases según el tema practicado (`1
 | Archivo | Qué hace | Entrada (`input`) | Estado |
 |---|---|---:|---|
 | `menu_principal.py` | Menú que reúne ejercicios de los bloques 1 a 5 en un solo script (468 líneas) | Sí | Parcial / con bugs conocidos* |
-| `desktop.ini` | Archivo de configuración de carpeta generado por Windows | No aplica | Ruido del SO (se puede quitar del tracking) |
 
 ---
 
@@ -107,13 +106,3 @@ Los scripts se conservan tal como fueron escritos al iniciar en programación. E
   - `tarea34()` repite los bugs de `ganador = 54` y `{g}` indefinido.
 - **`comandos-101.txt`:** tiene algunos errores tipográficos menores (`cop con`, `.thml`, numeración `27`/`28` repetida) y líneas en blanco al final.
 - **Sin pruebas automatizadas:** al ser ejercicios iniciales de consola, no incluyen suite de tests ni CI.
-
-## Limpieza opcional pendiente
-
-Si quieres dejar el repositorio todavía más ordenado en Git:
-
-```bash
-git rm --cached desktop.ini
-```
-
-Con el `.gitignore` incluido, `desktop.ini` y los archivos temporales de Python (`__pycache__/`, `*.pyc`) no se volverán a subir.
